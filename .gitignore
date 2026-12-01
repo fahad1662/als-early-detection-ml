@@ -1,0 +1,27 @@
+# ---- datasets: never commit ----
+Minsk2020_ALS_dataset.csv
+proact/*
+!proact/.gitkeep
+*PROACT*.csv
+*PROACT*.zip
+*.zip
+
+# patient-level data derived from PRO-ACT (redistribution not allowed)
+outputs_proact/modelling_table.csv
+outputs_proact/feature_summary.csv
+
+# demo output
+predictions.csv
+new_subjects.csv
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
