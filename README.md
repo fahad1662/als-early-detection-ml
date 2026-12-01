@@ -48,7 +48,7 @@ The datasets are **not** in this repository.
 ### Google Colab (recommended)
 
 ```python
-!git clone https://github.com/<your-username>/als-early-detection-ml.git
+!git clone https://github.com/<fahad1662>/als-early-detection-ml.git
 %cd als-early-detection-ml
 !pip install -q -r requirements.txt
 # upload Minsk2020_ALS_dataset.csv to this folder and the PRO-ACT CSVs to proact/
@@ -59,7 +59,7 @@ The datasets are **not** in this repository.
 ### Local
 
 ```bash
-git clone https://github.com/<your-username>/als-early-detection-ml.git
+git clone https://github.com/<fahad1662>/als-early-detection-ml.git
 cd als-early-detection-ml
 pip install -r requirements.txt
 python als_pipeline.py
